@@ -6,11 +6,11 @@
       },
       "locked": {
         "dir": "partitions/schemas",
-        "lastModified": 1795406287,
-        "narHash": "sha256-uuIC33gq1klz/qlguRFxuCQbzsnhOjWaJMjQ16RqfuE=",
+        "lastModified": 1795751818,
+        "narHash": "sha256-IOcb+6cB1fJGwkMjzBjObdG1N2gouWi46wDeyn39ilo=",
         "owner": "nixology",
         "repo": "core.nix",
-        "rev": "d3bf88cb2ee5b48a220a86aadba8fbdbe57bbb4f",
+        "rev": "06d7ad3709b2645205725f0e9505e81d464c93c5",
         "type": "github"
       },
       "original": {
