@@ -2,11 +2,11 @@
   "nodes": {
     "channel": {
       "locked": {
-        "lastModified": 1794644783,
-        "narHash": "sha256-3GnIGIy15bMduoS9RnWqKTmsJLWThla42UFtm0S7+us=",
+        "lastModified": 1795095985,
+        "narHash": "sha256-DOTZsOOoEtOY0ysY9L6JzyDHZm4lGBr6P1bt1mFXcRw=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "5d2b81a7a3be3e2f832879028e4d60abbf58e9a0",
+        "rev": "19cfded70b91ca0981373973c5b1efffdd4d6647",
         "type": "github"
       },
       "original": {
@@ -27,11 +27,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795406287,
-        "narHash": "sha256-uuIC33gq1klz/qlguRFxuCQbzsnhOjWaJMjQ16RqfuE=",
+        "lastModified": 1795751818,
+        "narHash": "sha256-IOcb+6cB1fJGwkMjzBjObdG1N2gouWi46wDeyn39ilo=",
         "owner": "nixology",
         "repo": "core.nix",
-        "rev": "d3bf88cb2ee5b48a220a86aadba8fbdbe57bbb4f",
+        "rev": "06d7ad3709b2645205725f0e9505e81d464c93c5",
         "type": "github"
       },
       "original": {
