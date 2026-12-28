@@ -6,11 +6,11 @@
       },
       "locked": {
         "dir": "partitions/schemas",
-        "lastModified": 1796097400,
-        "narHash": "sha256-XQA8AXwSBXzmcShGBKc5TRR6e0qX9aEymDumcsoSsFk=",
+        "lastModified": 1798036651,
+        "narHash": "sha256-REwTZs8w0S1ryl3EBYy1fvRQSxllKOJY3A8UtBVciQU=",
         "owner": "nixology",
         "repo": "core.nix",
-        "rev": "df8e91c2eb3662b26a8417d5aaef06448bbd27bc",
+        "rev": "e20ecfcce4e4e5241336a689d423a7455f7f360c",
         "type": "github"
       },
       "original": {
@@ -22,11 +22,11 @@
     },
     "flake-schemas": {
       "locked": {
-        "lastModified": 1780327564,
-        "narHash": "sha256-HiRPtA0spK+Dkgbhz/1zW9glXxNVB+L4Rj2VYmdawb8=",
+        "lastModified": 1798031776,
+        "narHash": "sha256-qG/uhmAlsQom30l7PsKDo7Vew5k4CAWaBcbbBo8SkCI=",
         "owner": "DeterminateSystems",
         "repo": "flake-schemas",
-        "rev": "6cc9bd98891b1fc6bb2b8cb3277df8bc72799ca6",
+        "rev": "864e9270e048cc52349bfb616f76a8565081ed1e",
         "type": "github"
       },
       "original": {
